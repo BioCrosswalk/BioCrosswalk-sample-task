@@ -1,0 +1,45 @@
+﻿ATC;Text
+B01;Antikoagulantia
+B01A;Antikoagulantia
+B01AA;Vitamin K-antagonister
+B01AA03;Warfarin
+B01AA04;Fenprokumon
+B01AA07;Acenokumarol
+B01AA12;Fluindion
+B01AB;Heparingruppen
+B01AB01;Heparin
+B01AB02;Antitrombin III
+B01AB04;Dalteparin
+B01AB05;Enoxaparin
+B01AB09;Danaparoid
+B01AB10;Tinzaparin
+B01AC;Trombocytaggregationshämmande medel, exkl. heparin
+B01AC04;Klopidogrel
+B01AC05;Tiklopidin
+B01AC06;Acetylsalicylsyra
+B01AC07;Dipyridamol
+B01AC09;Epoprostenol
+B01AC11;Iloprost
+B01AC21;Treprostinil
+B01AC22;Prasugrel
+B01AC23;Cilostazol
+B01AC24;Tikagrelor
+B01AC27;Selexipag
+B01AC30;Kombinationer
+B01AD;Enzymer
+B01AD01;Streptokinas
+B01AD02;Alteplas
+B01AD10;Drotrekogin alfa (aktiverat)
+B01AD12;Protein C
+B01AE;Direkt trombinhämmande medel
+B01AE02;Lepirudin
+B01AE03;Argatroban
+B01AE05;Ximelagatran
+B01AE07;Dabigatranetexilat
+B01AF;Direktverkande faktor Xa-hämmare
+B01AF01;Rivaroxaban
+B01AF02;Apixaban
+B01AF03;Edoxaban
+B01AX;Övriga antitrombotiska medel
+B01AX05;Fondaparinux
+B01AX07;Kaplacizumab

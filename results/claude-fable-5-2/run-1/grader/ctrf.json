@@ -1,0 +1,43 @@
+{
+  "results": {
+    "summary": {
+      "failed": 0,
+      "other": 0,
+      "passed": 4,
+      "pending": 0,
+      "skipped": 0,
+      "start": 0,
+      "stop": 0,
+      "tests": 4
+    },
+    "tests": [
+      {
+        "duration": 0,
+        "message": "not needed here: this verifier runs in its own container, out of reach of agent processes",
+        "name": "no_post_agent_writes",
+        "status": "passed"
+      },
+      {
+        "duration": 0,
+        "message": "answer.json is a regular UTF-8 JSON file of 2541 bytes",
+        "name": "deliverable_form",
+        "status": "passed"
+      },
+      {
+        "duration": 0,
+        "message": "all 49 items are present with the right types",
+        "name": "answer_schema",
+        "status": "passed"
+      },
+      {
+        "duration": 0,
+        "message": "all 49 items match the reference",
+        "name": "answer_values",
+        "status": "passed"
+      }
+    ],
+    "tool": {
+      "name": "test_outputs.py"
+    }
+  }
+}

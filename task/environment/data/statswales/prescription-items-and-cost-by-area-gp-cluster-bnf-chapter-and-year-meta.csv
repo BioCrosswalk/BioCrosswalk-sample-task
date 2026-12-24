@@ -1,0 +1,31 @@
+﻿"Dataset title","Prescription items and cost by area, GP cluster, BNF chapter and year"
+"Most recent update","16 July 2026"
+"Next update expected","September 2027"
+"Designation","Official statistics"
+"Time period covered","April 2014 to March 2026"
+"Data provider","NHS Wales Shared Services Partnership"
+"Data source","Prescribing Services"
+"Summary of dataset and variables","This dataset is based on items prescribed by any Welsh general practice staff member, qualified to prescribe, which are subsequently dispensed in the community in the UK.
+
+'Items’ refer to each different medicine or appliance listed on a prescription regardless of quantity or volume. Only items which are dispensed are counted.
+
+Net ingredient cost, measured in pounds sterling, is the underlying cost of the item, before any additional fees (for example, dispensing fees to pharmacies) or discounts (NHS clawbacks) are applied. 
+
+The British National Formulary (BNF) is a pharmaceutical reference book containing information and advice on prescribing. Every item prescribed is categorized by its BNF chapter. In the financial year 2025 to 2026 there were 22 different chapters.
+
+A 'cluster' is a collaborative way of providing health services in Wales, which brings together services provided by general practices, other primary care services, district nurses, social services and the third sector
+
+Clusters are not based on exact geographic areas, but bring together neighbouring service providers.  Unknown clusters contain to relatively small number of items (less than 0.5% of the total) prescribed in non-primary care contractor settings such as specialist continence services, prisons and police stations which we cannot map to a primary care cluster. However, they also include a small number of prescriptions which we cannot confidently map to a cluster due to possible data entry errors. 
+
+For data prior to the financial year visit either ‘Costs and items prescribed through general practices, Wales’ for Wales data back to 1973, or 'Items prescribed through general practices by BNF chapter and health board' for data by health board back to the financial year 2001 to 2002. In this dataset, some health board values may differ slightly as some prescriptions were previously assigned to health boards that can no longer be confidently assigned.
+
+The number of items prescribed, and their associated costs are based on the financial year recorded which may in a select number of cases be different than the year written."
+"Data collection or calculation","Prescriptions data are obtained from Prescribing Services, NHS Wales Shared Services Partnership and are based on information on prescription forms sent by the prescriber for payment.
+
+The Welsh Reference Data and Terminology Service (WRTS) in Digital Health and Care Wales are responsible for mainatining lists of clusters, with look ups to match each general practice to a cluster.
+
+Changes are infrequent, but cluster names and 'boundaries' can change over time. In addition, constituent general practices may move in and out of clusters."
+"Statistical quality","See associated statistical release and quality report for detailed notes, background and definitions."
+"Related reports","Statistical Release","https://www.gov.wales/primary-care-prescriptions"
+"Organisation","Welsh Government"
+"Contact email","stats.healthinfo@gov.wales"

@@ -1,0 +1,50 @@
+schema_version = "1.4"
+artifacts = ["/app/output"]
+
+[task]
+name = "biocrosswalk/drug-utilization-sheet"
+version = "1.0.0"
+description = "Bring a drug-utilization reference sheet of 49 exact figures up to date from 38 real public prescription-statistics, drug-register and price-list releases from more than twenty countries and territories."
+keywords = ["drug utilization", "pharmacoepidemiology", "Medicaid", "prescription statistics", "NDC", "ATC", "drug registers"]
+
+[[task.authors]]
+name = "Marox Labs"
+email = "mahder@maroxlabs.com"
+
+[metadata]
+author_name = "Marox Labs"
+author_email = "mahder@maroxlabs.com"
+category = "science-medicine"
+subcategory = "Long-horizon biomedical data analysis"
+tags = ["pharmacoepidemiology", "drug-utilization", "medicaid", "multi-source", "data-curation", "long-horizon"]
+expert_time_estimate_hours = 6.0
+relevant_experience = "Pharmacoepidemiologists and drug-utilization researchers at payers, health-technology-assessment agencies, Medicaid pharmacy units and university drug-utilization groups, who work with national prescription statistics, ATC, BNF and NDC coding, Medicaid State Drug Utilization Data and the Medicaid Drug Rebate Program product file."
+reward_type = "binary"
+difficulty_explanation = "Most of the work is breadth: 38 real releases from 33 publishers, each with its own format, codes, measures, periods and documentation, and each figure needs its own careful reading of that publisher's files. Six of the figures also run into a fault a careful analyst has to notice and repair: two suppressed age cells in the Danish table, French prices that use a comma both as the decimal mark and as a thousands separator, Scottish product codes saved in scientific notation for two of the three months, VA class codes that were re-issued, Canadian strengths stated per fill volume, and Medicaid drug categories that change from one quarter to the next. Those faults are loud and each one is solvable on its own. The decisive part is Illinois Medicaid. State Drug Utilization Data labels each product with the first ten characters of its name in the Medicaid Drug Rebate Program file, and manufacturers type those names themselves. A handful of generics in the three requested classes carry names that don't spell the ingredient: an old brand name (M-OXY, which is oxycodone tablets) and misspellings (Irebesartan, MONOCYCLINE, MINOCYLCINE, OXCODONE). The routine method joins the utilization rows to the rebate file by NDC and picks products by the ingredient's name. It gives smooth quarterly totals, plausible costs per prescription and a clean product list, and it misses 45 percent of the oxycodone prescriptions and about a fifth of the irbesartan and minocycline ones. The products' identity sits in the FDA application number and in the NDC's labeler and product codes, which the same rows carry, so an analyst who asks whether other NDCs share the application numbers of the products already picked finds every missing one. The data are real public releases from CMS and the other publishers, and the naming quirk is in the files exactly as their owners distribute them. This is the work of a pharmacoepidemiologist or drug-policy analyst preparing cross-national utilization comparisons, formulary reviews or opioid-stewardship reports."
+solution_explanation = "The reference solution reads each publisher's files with its own parser and applies each figure's definition: the right code level, measure, period, geography and status, with unit conversion where a definition asks for it (milligrams of adalimumab from each presentation's strength, international units of epoetin alfa from each HCPCS code's billing unit, won from thousands of won, kronor from millions of kronor), and reads each register's own status, date and scope fields, Japanese era dates and Taiwanese ROC dates included. The six figures with a fault get its repair: the Kolding total minus the 60-and-over class, the last comma of a French price as the decimal mark, each scientific-notation code replaced by the one full code with the same BNF code and leading digits, the class code whose active index row carries the requested name, strength divided by the volume it is stated for, and a join of the Medicaid categories on NDC and quarter. For Illinois it takes each NDC's latest 2024 rebate row and seeds each class from the product names across that whole file, leaving out combinations and the wrong forms. It then adds every NDC that shares a real FDA application number (seven digits, never the 0000000 placeholder) or a labeler and product code with a seeded product, checks that no addition is a combination or an excluded form, and sums prescriptions and reimbursed amounts over the unsuppressed Illinois rows. The key insight is that the application number identifies the product even when its name doesn't. Expanding by application number alone gives the same figures: the SQLite alternate solution does exactly that, and the pandas one repeats the reference's route with code of its own."
+verification_explanation = "tests/test.sh first clears any old reward, then runs the checker with its own interpreter under an 8-second limit, and writes 1 only after every check passes; a fault in the verifier itself is reported as a verifier error, never as the solver's 0. The checker reads /app/output/answer.json without following links. It has to be a regular file of at most 1 MiB, non-empty UTF-8 with no byte-order mark, NUL byte or invalid sequence, and valid JSON with no repeated key, holding one object with exactly the 49 keys and a finite number for each (booleans, strings, NaN and infinity fail). Each value is compared with tests/truth.json, which tests/build_truth.py computed beforehand from the shipped files; that script also stops unless the Illinois products it counts add up to the truth. The 39 whole-number figures must match exactly (3.0 counts as 3). For the counts and register tallies, every valid reading gives the same integer and every wrong one moves it by at least one whole item, person, pack, code, permit or entry. The Korean won total is a sum of whole thousands of won, so there's no rounding for a tolerance to absorb. Ten figures get a tolerance sized to the spread between valid methods. The Japanese and Taiwanese tablet totals, the epoetin alfa units, the adalimumab milligrams and the Swedish kronor may be one unit off, since their exact sums carry fractions or come from multiplying quantities by unit sizes, so rounding, truncation and binary floating point can each move the whole number by one. The kronor case is the odd one: the OECD gives Swedish sales in millions to one decimal, and multiplying that out in binary floating point lands a hair under the whole number, so truncating it gives one kronor less. The three Illinois dollar amounts allow 0.02 around the exact sum of the published cent values, enough for float accumulation over thousands of lines and either rounding of the last cent, and the Illinois single-source amount allows 0.05 because it adds up tens of thousands of lines. The Tennessee grams allow 0.05 around the DEA's printed total, because rebuilding it from the report's separately rounded parts drifts by 0.01 to 0.02. The bounds were checked against more than the reference: two independent solutions, one in pandas and one in SQLite with exact decimal sums, agree with it on every figure, and answers with truncated values, reordered keys, other whitespace or amounts moved inside their tolerance all score 1. Wrong methods land far outside. The name-based Illinois selection is thousands of prescriptions and tens of thousands of dollars off on all six Illinois items, the nearest wrong reading of a one-unit figure misses by 19,812 units or more, the nearest wrong Tennessee reading by 379.66 g, and the nearest wrong single-source reading by more than 32 million dollars. The verifier's timeout is 15 seconds, about 12 times its runtime: on one linux/amd64 CPU the slowest of three runs took 1.28 s."
+
+[verifier]
+timeout_sec = 15.0
+user = "root"
+environment_mode = "separate"
+
+[verifier.environment]
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 2048
+gpus = 0
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+
+[environment]
+build_timeout_sec = 1800.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+network_mode = "no-network"

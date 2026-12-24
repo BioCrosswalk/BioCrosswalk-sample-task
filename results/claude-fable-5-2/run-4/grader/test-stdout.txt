@@ -1,0 +1,7 @@
+verifier: mode=separate
+PASS no_post_agent_writes: not needed here: this verifier runs in its own container, out of reach of agent processes
+PASS deliverable_form: answer.json is a regular UTF-8 JSON file of 2541 bytes
+PASS answer_schema: all 49 items are present with the right types
+PASS answer_values: all 49 items match the reference
+checker: status=pass class=none
+verifier: reward=1 status=pass

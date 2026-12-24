@@ -1,0 +1,7 @@
+verifier: mode=separate
+PASS no_post_agent_writes: not needed here: this verifier runs in its own container, out of reach of agent processes
+FAIL deliverable_form: MISSING_DELIVERABLE: /app/output/answer.json does not exist
+SKIP answer_schema: not run because deliverable_form did not pass
+SKIP answer_values: not run because answer_schema did not pass
+checker: status=fail class=MISSING_DELIVERABLE
+verifier: reward=0 status=fail class=MISSING_DELIVERABLE

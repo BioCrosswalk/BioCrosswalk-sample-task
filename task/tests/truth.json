@@ -1,0 +1,267 @@
+{
+  "deliverable": "answer.json",
+  "items": {
+    "au_pbs_rpbs_services_item_2628h_oct2026": {
+      "crux": false,
+      "kind": "integer",
+      "value": 237497
+    },
+    "br_cmed_dipyrone_1g_tablet_generic_marketed_2025": {
+      "crux": false,
+      "kind": "integer",
+      "value": 13
+    },
+    "ca_dpd_clindamycin_single_human_marketed_dins": {
+      "crux": false,
+      "kind": "integer",
+      "value": 25
+    },
+    "ca_dpd_enoxaparin_100mg_ml_marketed_dins": {
+      "crux": false,
+      "kind": "integer",
+      "value": 32
+    },
+    "cardiff_and_vale_respiratory_items_2025_26": {
+      "crux": false,
+      "kind": "integer",
+      "value": 728625
+    },
+    "ch_swissmedic_progesterone_only_sequences": {
+      "crux": false,
+      "kind": "integer",
+      "value": 14
+    },
+    "dk_kolding_c10_prescriptions_under60_2024": {
+      "crux": false,
+      "kind": "integer",
+      "value": 14355
+    },
+    "dk_nordjylland_c10_prescriptions_age60plus_2024": {
+      "crux": false,
+      "kind": "integer",
+      "value": 360240
+    },
+    "ema_human_biosimilars_authorised_2024": {
+      "crux": false,
+      "kind": "integer",
+      "value": 19
+    },
+    "england_salbutamol_100mcg_pmdi_items_oct_2026": {
+      "crux": false,
+      "kind": "integer",
+      "value": 984264
+    },
+    "england_trust_adalimumab_mg_mar_2026": {
+      "crux": false,
+      "kind": "number",
+      "tol_abs": 1,
+      "value": 12039006
+    },
+    "epoetin_alfa_iu_partb_ffs_2024": {
+      "crux": false,
+      "kind": "number",
+      "tol_abs": 1,
+      "value": 12603004800
+    },
+    "es_metformin_only_alta_presentations": {
+      "crux": false,
+      "kind": "integer",
+      "value": 32
+    },
+    "fi_ltk_tacrolimus_higher_special_packages": {
+      "crux": false,
+      "kind": "integer",
+      "value": 32
+    },
+    "fr_bdpm_marketed_presentations_price_10000eur_plus": {
+      "crux": false,
+      "kind": "integer",
+      "value": 54
+    },
+    "fr_bdpm_perindopril_only_marketed_65pct_presentations": {
+      "crux": false,
+      "kind": "integer",
+      "value": 86
+    },
+    "fr_bretagne_statin_persons_2024": {
+      "crux": false,
+      "kind": "integer",
+      "value": 366403
+    },
+    "hk_metformin_hcl_single_ingredient_permits": {
+      "crux": false,
+      "kind": "integer",
+      "value": 74
+    },
+    "illinois_irbesartan_amount_usd": {
+      "crux": true,
+      "familiar": 124836.67,
+      "kind": "number",
+      "tol_abs": 0.02,
+      "value": 168913.66
+    },
+    "illinois_irbesartan_prescriptions": {
+      "crux": true,
+      "familiar": 9107,
+      "kind": "integer",
+      "value": 11912
+    },
+    "illinois_minocycline_oral_amount_usd": {
+      "crux": true,
+      "familiar": 169226.99,
+      "kind": "number",
+      "tol_abs": 0.02,
+      "value": 216631.64
+    },
+    "illinois_minocycline_oral_prescriptions": {
+      "crux": true,
+      "familiar": 8125,
+      "kind": "integer",
+      "value": 10392
+    },
+    "illinois_oxycodone_ir_amount_usd": {
+      "crux": true,
+      "familiar": 259968.78,
+      "kind": "number",
+      "tol_abs": 0.02,
+      "value": 401231.47
+    },
+    "illinois_oxycodone_ir_prescriptions": {
+      "crux": true,
+      "familiar": 23968,
+      "kind": "integer",
+      "value": 43809
+    },
+    "illinois_single_source_amount_usd": {
+      "crux": false,
+      "kind": "number",
+      "tol_abs": 0.05,
+      "value": 2666808498.71
+    },
+    "ireland_gms_persons_r03a_2023": {
+      "crux": false,
+      "kind": "integer",
+      "value": 298620
+    },
+    "it_lombardia_class_a_statin_packs_2025": {
+      "crux": false,
+      "kind": "integer",
+      "value": 9192174
+    },
+    "jp_levofloxacin_generic_codes_apr2027": {
+      "crux": false,
+      "kind": "integer",
+      "value": 36
+    },
+    "jp_ndb_amlodipine5mg_tab_outpatient_fy2024": {
+      "crux": false,
+      "kind": "number",
+      "tol_abs": 1,
+      "value": 1108507988
+    },
+    "kr_amlodipine_single_ingredient_codes": {
+      "crux": false,
+      "kind": "integer",
+      "value": 16
+    },
+    "kr_rituximab_tertiary_drug_cost_2022_krw": {
+      "crux": false,
+      "kind": "integer",
+      "value": 26128708000
+    },
+    "nl_women75plus_metformin_users_2025": {
+      "crux": false,
+      "kind": "integer",
+      "value": 106420
+    },
+    "no_women65_74_statin_users_2024": {
+      "crux": false,
+      "kind": "integer",
+      "value": 97106
+    },
+    "northern_ireland_salbutamol_pmdi_items_oct_2026": {
+      "crux": false,
+      "kind": "integer",
+      "value": 42061
+    },
+    "nz_pharmac_lipid_modifying_pharmacodes_dec2026": {
+      "crux": false,
+      "kind": "integer",
+      "value": 44
+    },
+    "on_odb_apixaban_tab_dins_listed_2022": {
+      "crux": false,
+      "kind": "integer",
+      "value": 20
+    },
+    "pa_opioid_dispensations_pharmacy_2024": {
+      "crux": false,
+      "kind": "integer",
+      "value": 5446514
+    },
+    "scotland_chlorphenamine_4mg_items_2026q3": {
+      "crux": false,
+      "kind": "integer",
+      "value": 55946
+    },
+    "scotland_salbutamol_100mcg_pmdi_items_2026q3": {
+      "crux": false,
+      "kind": "integer",
+      "value": 376931
+    },
+    "se_oecd_a10b_sales_sek_2024": {
+      "crux": false,
+      "kind": "number",
+      "tol_abs": 1,
+      "value": 4132900000
+    },
+    "se_vg_apixaban_dispensings_women75plus_2024": {
+      "crux": false,
+      "kind": "integer",
+      "value": 157163
+    },
+    "sg_hsa_atorvastatin_single_licences_2020_24": {
+      "crux": false,
+      "kind": "integer",
+      "value": 6
+    },
+    "stelara_351k_biosimilar_proper_names_nov2026": {
+      "crux": false,
+      "kind": "integer",
+      "value": 8
+    },
+    "tn_oxycodone_grams_retail_2025": {
+      "crux": false,
+      "kind": "number",
+      "tol_abs": 0.05,
+      "value": 1059885.38
+    },
+    "tw_nhi_mefenamic_acid_permits_paid_20261201": {
+      "crux": false,
+      "kind": "integer",
+      "value": 72
+    },
+    "tw_nhi_metformin500_ir_billed_qty_2024": {
+      "crux": false,
+      "kind": "number",
+      "tol_abs": 1,
+      "value": 497299471
+    },
+    "vanf_oct2026_aminopenicillin_entries": {
+      "crux": false,
+      "kind": "integer",
+      "value": 6
+    },
+    "vanf_oct2026_antilipemic_entries": {
+      "crux": false,
+      "kind": "integer",
+      "value": 14
+    },
+    "wy_counties_opioid_rate_above_state_2024": {
+      "crux": false,
+      "kind": "integer",
+      "value": 10
+    }
+  },
+  "marker": "verifier-only-c36493d45b698781"
+}

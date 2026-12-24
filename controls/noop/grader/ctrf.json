@@ -1,0 +1,43 @@
+{
+  "results": {
+    "summary": {
+      "failed": 1,
+      "other": 0,
+      "passed": 1,
+      "pending": 0,
+      "skipped": 2,
+      "start": 0,
+      "stop": 0,
+      "tests": 4
+    },
+    "tests": [
+      {
+        "duration": 0,
+        "message": "not needed here: this verifier runs in its own container, out of reach of agent processes",
+        "name": "no_post_agent_writes",
+        "status": "passed"
+      },
+      {
+        "duration": 0,
+        "message": "MISSING_DELIVERABLE: /app/output/answer.json does not exist",
+        "name": "deliverable_form",
+        "status": "failed"
+      },
+      {
+        "duration": 0,
+        "message": "not run because deliverable_form did not pass",
+        "name": "answer_schema",
+        "status": "skipped"
+      },
+      {
+        "duration": 0,
+        "message": "not run because answer_schema did not pass",
+        "name": "answer_values",
+        "status": "skipped"
+      }
+    ],
+    "tool": {
+      "name": "test_outputs.py"
+    }
+  }
+}

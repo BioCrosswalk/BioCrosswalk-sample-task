@@ -1,0 +1,1324 @@
+{
+  "id" : "rr54-ur6z",
+  "name" : "Dispensation Data without Buprenorphine Quarter 3 2016 - Current Quarterly County Health",
+  "assetType" : "dataset",
+  "attribution" : "Department of Health",
+  "averageRating" : 0,
+  "category" : "Opioid Related",
+  "createdAt" : 1527003879,
+  "description" : "View quarterly trends in opioid dispensation data for all Schedule II-V opioids. \nPlease see PDMP Data Technical Notes for additional details: https://www.health.pa.gov/topics/programs/PDMP/Pages/Data.aspx \nMore information from U.S. Department of Justice \nhttps://www.deadiversion.usdoj.gov/schedules/\nSchedule I Controlled Substances \nSubstances in this schedule have no currently accepted medical use in the United States, a lack of accepted safety for use under medical supervision, and a high potential for abuse.\nSome examples of substances listed in Schedule I are: heroin, lysergic acid diethylamide (LSD), marijuana (cannabis), peyote, methaqualone, and 3,4-methylenedioxymethamphetamine (\"Ecstasy\").\nSchedule II/IIN Controlled Substances (2/2N) \nSubstances in this schedule have a high potential for abuse which may lead to severe psychological or physical dependence.\nExamples of Schedule II narcotics include: hydromorphone (Dilaudid®), methadone (Dolophine®), meperidine (Demerol®), oxycodone (OxyContin®, Percocet®), and fentanyl (Sublimaze®, Duragesic®). Other Schedule II narcotics include: morphine, opium, codeine, and hydrocodone.\nExamples of Schedule IIN stimulants include: amphetamine (Dexedrine®, Adderall®), methamphetamine (Desoxyn®), and methylphenidate (Ritalin®).\nOther Schedule II substances include: amobarbital, glutethimide, and pentobarbital.\nSchedule III/IIIN Controlled Substances (3/3N) \nSubstances in this schedule have a potential for abuse less than substances in Schedules I or II and abuse may lead to moderate or low physical dependence or high psychological dependence.\nExamples of Schedule III narcotics include: products containing not more than 90 milligrams of codeine per dosage unit (Tylenol with Codeine®), and buprenorphine (Suboxone®).\nExamples of Schedule IIIN non-narcotics include: benzphetamine (Didrex®), phendimetrazine, ketamine, and anabolic steroids such as Depo®-Testosterone.\nSchedule IV Controlled Substances \nSubstances in this schedule have a low potential for abuse relative to substances in Schedule III.\nExamples of Schedule IV substances include: alprazolam (Xanax®), carisoprodol (Soma®), clonazepam (Klonopin®), clorazepate (Tranxene®), diazepam (Valium®), lorazepam (Ativan®), midazolam (Versed®), temazepam (Restoril®), and triazolam (Halcion®).\nSchedule V Controlled Substances \nSubstances in this schedule have a low potential for abuse relative to substances listed in Schedule IV and consist primarily of preparations containing limited quantities of certain narcotics.\nExamples of Schedule V substances include: cough preparations containing not more than 200 milligrams of codeine per 100 milliliters or per 100 grams (Robitussin AC®, Phenergan with Codeine®), and ezogabine.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 634,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "iconUrl" : "fileId:2c2d82cb-bc2c-4d5b-bc5e-c91b4ec6fdfe",
+  "licenseId" : "USGOV_WORKS",
+  "locale" : "en_US",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 36712263,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1615925059,
+  "publicationGroup" : 15217407,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1763042956,
+  "rowsUpdatedBy" : "6jh9-ydjy",
+  "tableId" : 18138598,
+  "totalTimesRated" : 0,
+  "viewCount" : 3534,
+  "viewLastModified" : 1763042942,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1528206533,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 3373445,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1528206533,
+    "targetAudience" : "public",
+    "workflowId" : 2176,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "6jh9-ydjy",
+      "displayName" : "Jere Matthews"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 530207647,
+    "name" : "County Name",
+    "dataTypeName" : "text",
+    "description" : "Pennsylvania County name; includes PENNSYLVANIA for the statewide rates",
+    "fieldName" : "county_name",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 65140881,
+    "width" : 232,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "York",
+      "null" : "0",
+      "top" : [ {
+        "item" : "York",
+        "count" : "1440"
+      }, {
+        "item" : "Monroe",
+        "count" : "1440"
+      }, {
+        "item" : "Westmoreland",
+        "count" : "1440"
+      }, {
+        "item" : "Columbia",
+        "count" : "1440"
+      }, {
+        "item" : "Union",
+        "count" : "1440"
+      }, {
+        "item" : "Pike",
+        "count" : "1440"
+      }, {
+        "item" : "Erie",
+        "count" : "1440"
+      }, {
+        "item" : "Snyder",
+        "count" : "1440"
+      }, {
+        "item" : "Franklin",
+        "count" : "1440"
+      }, {
+        "item" : "Clarion",
+        "count" : "1440"
+      }, {
+        "item" : "Cameron",
+        "count" : "1440"
+      }, {
+        "item" : "Lycoming",
+        "count" : "1440"
+      }, {
+        "item" : "Juniata",
+        "count" : "1440"
+      }, {
+        "item" : "Venango",
+        "count" : "1440"
+      }, {
+        "item" : "Sullivan",
+        "count" : "1440"
+      }, {
+        "item" : "Fulton",
+        "count" : "1440"
+      }, {
+        "item" : "Adams",
+        "count" : "1440"
+      }, {
+        "item" : "Carbon",
+        "count" : "1440"
+      }, {
+        "item" : "Bedford",
+        "count" : "1440"
+      }, {
+        "item" : "Crawford",
+        "count" : "1440"
+      } ],
+      "smallest" : "Adams",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : { }
+  }, {
+    "id" : 530207648,
+    "name" : "Rate or Count",
+    "dataTypeName" : "number",
+    "description" : "Number of or calculated dispensation rate for each county and PENNSYLVANIA for opioid prescriptions that have been filled by a dispensary and given to a patient.  Blank field indicates data was suppressed due to count between 1 and 5. ",
+    "fieldName" : "rate_or_count",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 65140882,
+    "width" : 256,
+    "cachedContents" : {
+      "non_null" : "97270",
+      "largest" : "2508071",
+      "null" : "650",
+      "top" : [ {
+        "item" : "0",
+        "count" : "96"
+      }, {
+        "item" : "20",
+        "count" : "92"
+      }, {
+        "item" : "10",
+        "count" : "84"
+      }, {
+        "item" : "16",
+        "count" : "79"
+      }, {
+        "item" : "8",
+        "count" : "79"
+      }, {
+        "item" : "18",
+        "count" : "78"
+      }, {
+        "item" : "19",
+        "count" : "78"
+      }, {
+        "item" : "21",
+        "count" : "78"
+      }, {
+        "item" : "11",
+        "count" : "77"
+      }, {
+        "item" : "24",
+        "count" : "77"
+      }, {
+        "item" : "14",
+        "count" : "71"
+      }, {
+        "item" : "13",
+        "count" : "71"
+      }, {
+        "item" : "17",
+        "count" : "71"
+      }, {
+        "item" : "28",
+        "count" : "70"
+      }, {
+        "item" : "29",
+        "count" : "70"
+      }, {
+        "item" : "12",
+        "count" : "69"
+      }, {
+        "item" : "6",
+        "count" : "64"
+      }, {
+        "item" : "30",
+        "count" : "64"
+      }, {
+        "item" : "23",
+        "count" : "63"
+      }, {
+        "item" : "15",
+        "count" : "61"
+      } ],
+      "smallest" : "0",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 530207649,
+    "name" : "Type of Drug Class",
+    "dataTypeName" : "text",
+    "description" : "Identifies the group of drugs being reported on.  Opioids (All Schedule) - excluding buprenorphine - includes Schedule II - V opioid dispensations except buprenorphine dispensations  (https://uscode.house.gov/view.xhtml;jsessionid=2C85B8DEBFB1BB15A7D31E29A34C3DAA?req=granuleid%3AUSC-prelim-title21&saved=%7CZ3JhbnVsZWlkOlVTQy1wcmVsaW0tdGl0bGUyMS1zZWN0aW9uODAx%7C%7C%7C0%7Cfalse%7Cprelim&edition=prelim )  dispensation = a prescription that has been filled by a dispensary and given to a patient",
+    "fieldName" : "type_of_drug_class",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 65140883,
+    "width" : 316,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "Opioids (All Schedules) - excluding Buprenorphine",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Opioids (All Schedules) - excluding Buprenorphine",
+        "count" : "97920"
+      } ],
+      "smallest" : "Opioids (All Schedules) - excluding Buprenorphine",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : { }
+  }, {
+    "id" : 530207650,
+    "name" : "Type of Rate or Count Measure",
+    "dataTypeName" : "text",
+    "description" : "Identifies whether the Rate or Count Column displays the  count of dispensations filled by a dispensary and given to a patient or the Rate of Dispensations per 1000 Residents - calculated using quarterly counts as numerators and county populations as denominators; based on the location of the dispensary",
+    "fieldName" : "type_of_rate_or_count_measure",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 65140884,
+    "width" : 448,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "Rate of Prescriptions (by patient location) per 10,000 Population",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Number of Dispensations (by pharmacy location)",
+        "count" : "24480"
+      }, {
+        "item" : "Number of Prescriptions (by patient location)",
+        "count" : "24480"
+      }, {
+        "item" : "Rate of Dispensations (by pharmacy location) per 10,000 Population",
+        "count" : "24480"
+      }, {
+        "item" : "Rate of Prescriptions (by patient location) per 10,000 Population",
+        "count" : "24480"
+      } ],
+      "smallest" : "Number of Dispensations (by pharmacy location)",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : { }
+  }, {
+    "id" : 530207651,
+    "name" : "Age Group",
+    "dataTypeName" : "text",
+    "description" : "Indicates whether data represents total age population (All Ages) or specific Age Groups, including 0-14 years of age, 15-24 years of age, 25-34 years of age, 35-44 years of age, 45-54 years of age, 55-64 years of age or 65 and older (65+).",
+    "fieldName" : "age_group",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 115094811,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "All Ages",
+      "null" : "0",
+      "top" : [ {
+        "item" : "All Ages",
+        "count" : "29376"
+      }, {
+        "item" : "15-24",
+        "count" : "9792"
+      }, {
+        "item" : "25-34",
+        "count" : "9792"
+      }, {
+        "item" : "0-14",
+        "count" : "9792"
+      }, {
+        "item" : "55-64",
+        "count" : "9792"
+      }, {
+        "item" : "35-44",
+        "count" : "9792"
+      }, {
+        "item" : "45-54",
+        "count" : "9792"
+      }, {
+        "item" : "65+",
+        "count" : "9792"
+      } ],
+      "smallest" : "0-14",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : { }
+  }, {
+    "id" : 530207652,
+    "name" : "Gender",
+    "dataTypeName" : "text",
+    "description" : "Indicates whether data represents both genders (All Genders) or separate values for Males and Females.",
+    "fieldName" : "gender",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 115094812,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "Male",
+      "null" : "0",
+      "top" : [ {
+        "item" : "All Genders",
+        "count" : "78336"
+      }, {
+        "item" : "Male",
+        "count" : "9792"
+      }, {
+        "item" : "Female",
+        "count" : "9792"
+      } ],
+      "smallest" : "All Genders",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : { }
+  }, {
+    "id" : 530207654,
+    "name" : "Time Measure",
+    "dataTypeName" : "text",
+    "description" : "Time frame the rate is based on",
+    "fieldName" : "time_measure",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 65140885,
+    "width" : 244,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "Quarterly Counts",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Quarterly Counts",
+        "count" : "97920"
+      } ],
+      "smallest" : "Quarterly Counts",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : { }
+  }, {
+    "id" : 530207655,
+    "name" : "Year",
+    "dataTypeName" : "text",
+    "description" : "Calendar Year the data is based on",
+    "fieldName" : "year",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 65140886,
+    "width" : 148,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "2025",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2021",
+        "count" : "10880"
+      }, {
+        "item" : "2019",
+        "count" : "10880"
+      }, {
+        "item" : "2023",
+        "count" : "10880"
+      }, {
+        "item" : "2022",
+        "count" : "10880"
+      }, {
+        "item" : "2017",
+        "count" : "10880"
+      }, {
+        "item" : "2024",
+        "count" : "10880"
+      }, {
+        "item" : "2018",
+        "count" : "10880"
+      }, {
+        "item" : "2020",
+        "count" : "10880"
+      }, {
+        "item" : "2016",
+        "count" : "5440"
+      }, {
+        "item" : "2025",
+        "count" : "5440"
+      } ],
+      "smallest" : "2016",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 530207656,
+    "name" : "Time Period",
+    "dataTypeName" : "text",
+    "description" : "Timeframe for calculated rate in the format of Year and Calendar Quarter (YYYY QQ)",
+    "fieldName" : "time_period",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 65140887,
+    "width" : 232,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "2025 Q2",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2023 Q1",
+        "count" : "2720"
+      }, {
+        "item" : "2020 Q3",
+        "count" : "2720"
+      }, {
+        "item" : "2021 Q2",
+        "count" : "2720"
+      }, {
+        "item" : "2019 Q1",
+        "count" : "2720"
+      }, {
+        "item" : "2023 Q4",
+        "count" : "2720"
+      }, {
+        "item" : "2023 Q2",
+        "count" : "2720"
+      }, {
+        "item" : "2019 Q3",
+        "count" : "2720"
+      }, {
+        "item" : "2020 Q4",
+        "count" : "2720"
+      }, {
+        "item" : "2023 Q3",
+        "count" : "2720"
+      }, {
+        "item" : "2021 Q3",
+        "count" : "2720"
+      }, {
+        "item" : "2025 Q1",
+        "count" : "2720"
+      }, {
+        "item" : "2021 Q4",
+        "count" : "2720"
+      }, {
+        "item" : "2016 Q3",
+        "count" : "2720"
+      }, {
+        "item" : "2024 Q1",
+        "count" : "2720"
+      }, {
+        "item" : "2018 Q4",
+        "count" : "2720"
+      }, {
+        "item" : "2018 Q1",
+        "count" : "2720"
+      }, {
+        "item" : "2019 Q2",
+        "count" : "2720"
+      }, {
+        "item" : "2018 Q3",
+        "count" : "2720"
+      }, {
+        "item" : "2024 Q3",
+        "count" : "2720"
+      }, {
+        "item" : "2022 Q3",
+        "count" : "2720"
+      } ],
+      "smallest" : "2016 Q3",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : { }
+  }, {
+    "id" : 530207657,
+    "name" : "Quarter Date Start",
+    "dataTypeName" : "calendar_date",
+    "description" : "Start date for the Quarter for which the data is being reported",
+    "fieldName" : "quarter_date_start",
+    "position" : 10,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 65140888,
+    "width" : 316,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "2025-04-01T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2017-01-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2018-01-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2019-04-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2024-10-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2023-04-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2023-10-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2020-07-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2020-10-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2024-01-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2024-04-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2016-10-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2025-04-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2018-07-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2022-01-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2022-07-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2018-04-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2019-01-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2017-04-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2016-07-01T00:00:00.000",
+        "count" : "2720"
+      }, {
+        "item" : "2017-10-01T00:00:00.000",
+        "count" : "2720"
+      } ],
+      "smallest" : "2016-07-01T00:00:00.000",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : {
+      "view" : "date"
+    }
+  }, {
+    "id" : 530207658,
+    "name" : "Notes",
+    "dataTypeName" : "text",
+    "description" : "Provides information about data suppression",
+    "fieldName" : "notes",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 87321861,
+    "cachedContents" : {
+      "non_null" : "650",
+      "largest" : "Not displayed when count is between 1 and 5.",
+      "null" : "97270",
+      "top" : [ {
+        "item" : "Not displayed when count is between 1 and 5.",
+        "count" : "650"
+      } ],
+      "smallest" : "Not displayed when count is between 1 and 5.",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : { }
+  }, {
+    "id" : 530207659,
+    "name" : "County Code Number",
+    "dataTypeName" : "number",
+    "description" : "There are 67 counties in Pennsylvania. They are number 01 through 67 in alphabetical order; 00 identifies the statewides totals.",
+    "fieldName" : "county_code_number",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 65140889,
+    "width" : 316,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "67",
+      "null" : "0",
+      "top" : [ {
+        "item" : "33",
+        "count" : "1440"
+      }, {
+        "item" : "55",
+        "count" : "1440"
+      }, {
+        "item" : "19",
+        "count" : "1440"
+      }, {
+        "item" : "29",
+        "count" : "1440"
+      }, {
+        "item" : "3",
+        "count" : "1440"
+      }, {
+        "item" : "14",
+        "count" : "1440"
+      }, {
+        "item" : "17",
+        "count" : "1440"
+      }, {
+        "item" : "7",
+        "count" : "1440"
+      }, {
+        "item" : "64",
+        "count" : "1440"
+      }, {
+        "item" : "52",
+        "count" : "1440"
+      }, {
+        "item" : "34",
+        "count" : "1440"
+      }, {
+        "item" : "37",
+        "count" : "1440"
+      }, {
+        "item" : "39",
+        "count" : "1440"
+      }, {
+        "item" : "18",
+        "count" : "1440"
+      }, {
+        "item" : "58",
+        "count" : "1440"
+      }, {
+        "item" : "25",
+        "count" : "1440"
+      }, {
+        "item" : "59",
+        "count" : "1440"
+      }, {
+        "item" : "28",
+        "count" : "1440"
+      }, {
+        "item" : "2",
+        "count" : "1440"
+      }, {
+        "item" : "8",
+        "count" : "1440"
+      } ],
+      "smallest" : "0",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 530207660,
+    "name" : "County Code Text",
+    "dataTypeName" : "text",
+    "description" : "There are 67 counties in Pennsylvania. They are number 01 through 67 in alphabetical order; 00 identifies the statewides totals. This column has the codes formatted as text fields to integrate with other files where county codes are used in place of names and for easier coding within certain software",
+    "fieldName" : "county_code_text",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 65140890,
+    "width" : 292,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "67",
+      "null" : "0",
+      "top" : [ {
+        "item" : "28",
+        "count" : "1440"
+      }, {
+        "item" : "01",
+        "count" : "1440"
+      }, {
+        "item" : "39",
+        "count" : "1440"
+      }, {
+        "item" : "19",
+        "count" : "1440"
+      }, {
+        "item" : "20",
+        "count" : "1440"
+      }, {
+        "item" : "23",
+        "count" : "1440"
+      }, {
+        "item" : "14",
+        "count" : "1440"
+      }, {
+        "item" : "25",
+        "count" : "1440"
+      }, {
+        "item" : "02",
+        "count" : "1440"
+      }, {
+        "item" : "34",
+        "count" : "1440"
+      }, {
+        "item" : "64",
+        "count" : "1440"
+      }, {
+        "item" : "07",
+        "count" : "1440"
+      }, {
+        "item" : "18",
+        "count" : "1440"
+      }, {
+        "item" : "32",
+        "count" : "1440"
+      }, {
+        "item" : "38",
+        "count" : "1440"
+      }, {
+        "item" : "58",
+        "count" : "1440"
+      }, {
+        "item" : "37",
+        "count" : "1440"
+      }, {
+        "item" : "33",
+        "count" : "1440"
+      }, {
+        "item" : "30",
+        "count" : "1440"
+      }, {
+        "item" : "13",
+        "count" : "1440"
+      } ],
+      "smallest" : "00",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 530207661,
+    "name" : "State FIPS Code",
+    "dataTypeName" : "text",
+    "description" : "These are the first 2 digits of the 5-digit Federal Information Processing Standard (FIPS) code that designate the State association. Each State has its own 2-digit number and each County within the state has its own 3-digit number which are combined into a 5-digit number to uniquely identify every US county. For more technical details : Federal Information Processing Standards Publications (FIPS PUBS) are issued by the National Institute of Standards and Technology (NIST) after approval by the Secretary of Commerce pursuant to Section 111 (d) of the Federal Property and Administrative Services Act of 1949 as amended by the Computer Security Act of 1987, Public Law 100-235. Federal Information Processing Standard (FIPS) 6-4, Counties and Equivalent Entities of the U.S., Its Possessions, and Associated Areas -- 90 Aug 31 , provides the names and codes that represent the counties and other entities treated as equivalent legal and/or statistical subdivisions of the 50 States, the District of Columbia, and the possessions and freely associated areas of the United States. Counties are considered to be the \"first-order subdivisions\" of each State and statistically equivalent entity, regardless of their local designations (county, parish, borough, etc.). Information gathered from census data - https://www.census.gov/library/reference/code-lists/ansi.html",
+    "fieldName" : "state_fips_code",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 65140891,
+    "width" : 280,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "42",
+      "null" : "0",
+      "top" : [ {
+        "item" : "42",
+        "count" : "97920"
+      } ],
+      "smallest" : "42",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 530207662,
+    "name" : "County FIPS Code",
+    "dataTypeName" : "text",
+    "description" : "The FIPS county code is a five-digit Federal Information Processing Standard (FIPS) code (FIPS 6-4) which uniquely identifies counties and county equivalents in the United States, certain U.S. possessions, and certain freely associated states. This is the 3-digit part of the 5-digit county FIPS code specifically standing for the county.",
+    "fieldName" : "county_fips_code",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 65140892,
+    "width" : 292,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "133",
+      "null" : "0",
+      "top" : [ {
+        "item" : "069",
+        "count" : "1440"
+      }, {
+        "item" : "065",
+        "count" : "1440"
+      }, {
+        "item" : "001",
+        "count" : "1440"
+      }, {
+        "item" : "129",
+        "count" : "1440"
+      }, {
+        "item" : "121",
+        "count" : "1440"
+      }, {
+        "item" : "109",
+        "count" : "1440"
+      }, {
+        "item" : "113",
+        "count" : "1440"
+      }, {
+        "item" : "039",
+        "count" : "1440"
+      }, {
+        "item" : "009",
+        "count" : "1440"
+      }, {
+        "item" : "027",
+        "count" : "1440"
+      }, {
+        "item" : "115",
+        "count" : "1440"
+      }, {
+        "item" : "011",
+        "count" : "1440"
+      }, {
+        "item" : "033",
+        "count" : "1440"
+      }, {
+        "item" : "089",
+        "count" : "1440"
+      }, {
+        "item" : "055",
+        "count" : "1440"
+      }, {
+        "item" : "053",
+        "count" : "1440"
+      }, {
+        "item" : "047",
+        "count" : "1440"
+      }, {
+        "item" : "041",
+        "count" : "1440"
+      }, {
+        "item" : "125",
+        "count" : "1440"
+      }, {
+        "item" : "067",
+        "count" : "1440"
+      } ],
+      "smallest" : "000",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 530207663,
+    "name" : "Latitude",
+    "dataTypeName" : "text",
+    "description" : "This includes a generic point of Latitude for each county and a generic point for the state of PA to help with creating visuals such as maps. If the statewide total for PA should be shown on the map, this latitude provides the means to show the statewide total at the SE part of PA actually in Maryland, so that the statewide total can be shown on on the map without adding to the total within another county.",
+    "fieldName" : "latitude",
+    "position" : 16,
+    "renderTypeName" : "text",
+    "tableColumnId" : 94380716,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "41.99413787",
+      "null" : "0",
+      "top" : [ {
+        "item" : "41.42819416",
+        "count" : "1440"
+      }, {
+        "item" : "41.40341259",
+        "count" : "1440"
+      }, {
+        "item" : "40.00444354",
+        "count" : "1440"
+      }, {
+        "item" : "40.416105",
+        "count" : "1440"
+      }, {
+        "item" : "40.61274928",
+        "count" : "1440"
+      }, {
+        "item" : "39.97487056",
+        "count" : "1440"
+      }, {
+        "item" : "41.332572",
+        "count" : "1440"
+      }, {
+        "item" : "41.19279129",
+        "count" : "1440"
+      }, {
+        "item" : "41.17836439",
+        "count" : "1440"
+      }, {
+        "item" : "40.41974636",
+        "count" : "1440"
+      }, {
+        "item" : "41.30237777",
+        "count" : "1440"
+      }, {
+        "item" : "40.48555024",
+        "count" : "1440"
+      }, {
+        "item" : "40.19109663",
+        "count" : "1440"
+      }, {
+        "item" : "41.64969805",
+        "count" : "1440"
+      }, {
+        "item" : "40.367597",
+        "count" : "1440"
+      }, {
+        "item" : "39.91657867",
+        "count" : "1440"
+      }, {
+        "item" : "41.02801824",
+        "count" : "1440"
+      }, {
+        "item" : "39.92487511",
+        "count" : "1440"
+      }, {
+        "item" : "40.9193135",
+        "count" : "1440"
+      }, {
+        "item" : "41.77333834",
+        "count" : "1440"
+      } ],
+      "smallest" : "39.346129",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : { }
+  }, {
+    "id" : 530207664,
+    "name" : "Longitude",
+    "dataTypeName" : "text",
+    "description" : "This includes a generic point of Longitude for each county and a generic point for the state of PA to help with creating visuals such as maps. If the statewide total for PA should be shown on the map, this latitude provides the means to show the statewide total at the SE part of PA actually in Maryland, so that the statewide total can be shown on on the map without adding to the total within another county.",
+    "fieldName" : "longitude",
+    "position" : 17,
+    "renderTypeName" : "text",
+    "tableColumnId" : 94380715,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "largest" : "-80.35107356",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-77.25788076",
+        "count" : "1440"
+      }, {
+        "item" : "-77.06415803",
+        "count" : "1440"
+      }, {
+        "item" : "-75.60099481",
+        "count" : "1440"
+      }, {
+        "item" : "-77.72398845",
+        "count" : "1440"
+      }, {
+        "item" : "-80.22943817",
+        "count" : "1440"
+      }, {
+        "item" : "-76.71188423",
+        "count" : "1440"
+      }, {
+        "item" : "-79.03100206",
+        "count" : "1440"
+      }, {
+        "item" : "-80.25180083",
+        "count" : "1440"
+      }, {
+        "item" : "-78.34907687",
+        "count" : "1440"
+      }, {
+        "item" : "-80.33754114",
+        "count" : "1440"
+      }, {
+        "item" : "-76.72576052",
+        "count" : "1440"
+      }, {
+        "item" : "-77.9827661",
+        "count" : "1440"
+      }, {
+        "item" : "-78.71894174",
+        "count" : "1440"
+      }, {
+        "item" : "-80.35107356",
+        "count" : "1440"
+      }, {
+        "item" : "-80.0407591",
+        "count" : "1440"
+      }, {
+        "item" : "-77.07255968",
+        "count" : "1440"
+      }, {
+        "item" : "-75.75626498",
+        "count" : "1440"
+      }, {
+        "item" : "-76.46182575",
+        "count" : "1440"
+      }, {
+        "item" : "-75.11291241",
+        "count" : "1440"
+      }, {
+        "item" : "-79.91711779",
+        "count" : "1440"
+      } ],
+      "smallest" : "-75.03270924",
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : { }
+  }, {
+    "id" : 530207665,
+    "name" : "Georeferenced Latitude & Longitude",
+    "dataTypeName" : "point",
+    "description" : "This includes a georeferenced generic point of Longitude for each county and a generic point for the state of PA to help with creating visuals such as maps. If the statewide total for PA should be shown on the map, this latitude provides the means to show the statewide total at the SE part of PA actually in Maryland, so that the statewide total can be shown on on the map without adding to the total within another county.",
+    "fieldName" : "geocoded_column",
+    "position" : 18,
+    "renderTypeName" : "point",
+    "tableColumnId" : 94380714,
+    "cachedContents" : {
+      "non_null" : "97920",
+      "null" : "0",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -78.34907687, 40.48555024 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -78.49116474, 40.00737536 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.25788076, 41.77333834 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.25138768, 40.04590796 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.72576052, 39.92192531 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.77960568, 40.41974636 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.22332385, 40.70751243 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.66470527, 41.02801824 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.51825624, 41.79117814 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.26866271, 40.16759839 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.89879229, 41.74420644 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -79.27858158, 41.81675237 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.72398845, 39.92786197 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -80.11321083, 41.68546907 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -79.98619843, 40.46735543 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -80.33754114, 40.99325035 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -80.26009411, 41.30237777 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.82500112, 40.9193135 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.5147922, 41.4480994 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.60099481, 40.61464794 ],
+          "type" : "Point"
+        },
+        "count" : "1440"
+      } ],
+      "count" : "97920",
+      "cardinality" : "97920"
+    },
+    "format" : { }
+  }, {
+    "id" : 530207667,
+    "name" : "Pennsylvania County Boundaries",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : ":@computed_region_nmsq_hqvv",
+    "position" : 21,
+    "renderTypeName" : "number",
+    "tableColumnId" : 94380721,
+    "computationStrategy" : {
+      "source_columns" : [ "geocoded_column" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_nmsq-hqvv",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 530207668,
+    "name" : "Municipality Boundary",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : ":@computed_region_amqz_jbr4",
+    "position" : 22,
+    "renderTypeName" : "number",
+    "tableColumnId" : 94380717,
+    "computationStrategy" : {
+      "source_columns" : [ "geocoded_column" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_amqz-jbr4",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 530207669,
+    "name" : "Pa School Districts (2017)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : ":@computed_region_rayf_jjgk",
+    "position" : 23,
+    "renderTypeName" : "number",
+    "tableColumnId" : 94380718,
+    "computationStrategy" : {
+      "source_columns" : [ "geocoded_column" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_rayf-jjgk",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 530207670,
+    "name" : "Pa House Districts (2017-01)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : ":@computed_region_r6rf_p9et",
+    "position" : 24,
+    "renderTypeName" : "number",
+    "tableColumnId" : 94380719,
+    "computationStrategy" : {
+      "source_columns" : [ "geocoded_column" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_r6rf-p9et",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 530207671,
+    "name" : "Pa Senatorial Districts (2017-01)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : ":@computed_region_d3gw_znnf",
+    "position" : 25,
+    "renderTypeName" : "number",
+    "tableColumnId" : 94380720,
+    "computationStrategy" : {
+      "source_columns" : [ "geocoded_column" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_d3gw-znnf",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain U.S. Government",
+    "termsLink" : "https://www.usa.gov/government-works"
+  },
+  "metadata" : {
+    "rdfSubject" : "0",
+    "attachments" : [ {
+      "filename" : "PDMPDataTechnicalNotes Opioid Dispensation Data.pdf",
+      "assetId" : "1d9c44d5-cb5f-4e88-9717-b6f47e76f048",
+      "name" : "PDMPDataTechnicalNotes Opioid Dispensation Data.pdf"
+    } ],
+    "custom_fields" : {
+      "Data Management" : {
+        "Update Frequency" : "Quarterly",
+        "Business Owner" : "Department of Health (DOH)",
+        "Release Level" : "Provisional"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "6jh9-ydjy",
+    "displayName" : "Jere Matthews",
+    "profileImageUrlLarge" : "/api/users/6jh9-ydjy/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/6jh9-ydjy/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/6jh9-ydjy/profile_images/TINY",
+    "screenName" : "Jere Matthews",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "6jh9-ydjy",
+    "displayName" : "Jere Matthews",
+    "profileImageUrlLarge" : "/api/users/6jh9-ydjy/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/6jh9-ydjy/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/6jh9-ydjy/profile_images/TINY",
+    "screenName" : "Jere Matthews",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "opioid", "dispensation", "drug", "morphine", "health", "doh", "buprenorphine" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

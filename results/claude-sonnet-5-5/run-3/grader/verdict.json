@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "class": null,
+      "detail": "not needed here: this verifier runs in its own container, out of reach of agent processes",
+      "name": "no_post_agent_writes",
+      "status": "passed"
+    },
+    {
+      "class": null,
+      "detail": "answer.json is a regular UTF-8 JSON file of 2541 bytes",
+      "name": "deliverable_form",
+      "status": "passed"
+    },
+    {
+      "class": null,
+      "detail": "all 49 items are present with the right types",
+      "name": "answer_schema",
+      "status": "passed"
+    },
+    {
+      "class": "CRUX_MISS",
+      "detail": "2 crux item(s) are wrong ('illinois_oxycodone_ir_amount_usd' (6930269.0x tolerance), 'illinois_oxycodone_ir_prescriptions')",
+      "name": "answer_values",
+      "status": "failed"
+    }
+  ],
+  "detail": "2 crux item(s) are wrong ('illinois_oxycodone_ir_amount_usd' (6930269.0x tolerance), 'illinois_oxycodone_ir_prescriptions')",
+  "mode": "separate",
+  "primary_class": "CRUX_MISS",
+  "reward": 0,
+  "status": "fail"
+}

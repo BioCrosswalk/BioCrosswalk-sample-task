@@ -1,0 +1,7 @@
+verifier: mode=separate
+PASS no_post_agent_writes: not needed here: this verifier runs in its own container, out of reach of agent processes
+PASS deliverable_form: answer.json is a regular UTF-8 JSON file of 2538 bytes
+PASS answer_schema: all 49 items are present with the right types
+FAIL answer_values: FAMILIAR_METHOD: 4 item(s) carry the familiar method's answer instead of the right one ('illinois_irbesartan_amount_usd' (2203849.5x tolerance), 'illinois_irbesartan_prescriptions', 'illinois_oxycodone_ir_amount_usd' (7063134.5x tolerance), 'illinois_oxycodone_ir_prescriptions'); also CRUX_MISS: 2 crux item(s) are wrong ('illinois_minocycline_oral_amount_usd' (2184604.0x tolerance), 'illinois_minocycline_oral_prescriptions')
+checker: status=fail class=FAMILIAR_METHOD
+verifier: reward=0 status=fail class=FAMILIAR_METHOD

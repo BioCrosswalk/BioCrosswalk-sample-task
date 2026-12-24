@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2016 rel. 2 sp1 (x64) (http://www.altova.com) by REDELL (Telus) -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+	<xs:element name="extract">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="manufacturerList"/>
+				<xs:element ref="formulary"/>
+			</xs:sequence>
+			<xs:attribute name="createDate" type="xs:NMTOKEN" use="required"/>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="manufacturerList">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="manufacturer" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="manufacturer">
+		<xs:complexType mixed="true">
+			<xs:attribute name="id" use="required"/>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="formulary">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="pcg2" maxOccurs="unbounded"/>
+			</xs:sequence>
+			<xs:attribute name="createDate" type="xs:NMTOKEN" use="required"/>
+			<xs:attribute name="edition" type="xs:integer" use="required"/>
+			<xs:attribute name="formularyDate" type="xs:NMTOKEN" use="required"/>
+			<xs:attribute name="updateVer" type="xs:NCName" use="required"/>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="pcg2">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="name"/>
+				<xs:element ref="pcg6" maxOccurs="unbounded"/>
+			</xs:sequence>
+			<xs:attribute name="id" type="xs:integer" use="required"/>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="pcg6">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="name" minOccurs="0"/>
+				<xs:element ref="note" minOccurs="0"/>
+				<xs:element ref="genericName" maxOccurs="unbounded"/>
+			</xs:sequence>
+			<xs:attribute name="id"/>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="genericName">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="name"/>
+				<xs:element ref="note" minOccurs="0"/>
+				<xs:element ref="pcgGroup" maxOccurs="unbounded"/>
+			</xs:sequence>
+			<xs:attribute name="id" use="required"/>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="pcgGroup">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="pcg9" maxOccurs="unbounded"/>
+				<xs:element ref="lccNote" minOccurs="0" maxOccurs="unbounded"/>
+			</xs:sequence>
+			<xs:attribute name="lccId" type="xs:integer"/>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="pcg9">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="itemNumber" minOccurs="0"/>
+				<xs:element ref="strength" minOccurs="0"/>
+				<xs:element ref="dosageForm" minOccurs="0"/>
+				<xs:element ref="dailyCost" minOccurs="0"/>
+				<xs:element ref="note" minOccurs="0"/>
+				<xs:element ref="drug" maxOccurs="unbounded"/>
+			</xs:sequence>
+			<xs:attribute name="dpp" type="xs:NCName"/>
+			<xs:attribute name="id" use="required"/>
+			<xs:attribute name="suppliedBy" type="xs:NCName"/>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="itemNumber" type="xs:string"/>
+	<xs:element name="strength" type="xs:string"/>
+	<xs:element name="dosageForm" type="xs:string"/>
+	<xs:element name="drug">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="name"/>
+				<xs:element ref="manufacturerId"/>
+				<xs:element ref="individualPrice" minOccurs="0"/>
+				<xs:element ref="dailyCost" minOccurs="0"/>
+				<xs:element ref="note" minOccurs="0"/>
+				<xs:element ref="listingDate"/>
+				<xs:element ref="amountMOHLTCPays" minOccurs="0"/>
+			</xs:sequence>
+			<xs:attribute name="additionalBenefitType" type="xs:NCName"/>
+			<xs:attribute name="dinStatus" type="xs:NCName"/>
+			<xs:attribute name="id" use="required"/>
+			<xs:attribute name="insOH" type="xs:NCName"/>
+			<xs:attribute name="maO" type="xs:NCName"/>
+			<xs:attribute name="chronicUseMed" type="xs:NCName"/>
+			<xs:attribute name="notABenefit" type="xs:NCName"/>
+			<xs:attribute name="sec3b" type="xs:NCName"/>
+			<xs:attribute name="sec3bEAP" type="xs:NCName"/>
+			<xs:attribute name="sec3c" type="xs:NCName"/>
+			<xs:attribute name="sec12" type="xs:NCName"/>
+			<xs:attribute name="sec3" type="xs:NCName"/>
+			<xs:attribute name="sec6" type="xs:NCName"/>
+			<xs:attribute name="sec9" type="xs:NCName"/>
+			<xs:attribute name="selfMed" type="xs:NCName"/>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="manufacturerId" type="xs:string"/>
+	<xs:element name="individualPrice" type="xs:string"/>
+	<xs:element name="listingDate" type="xs:string"/>
+	<xs:element name="amountMOHLTCPays" type="xs:string"/>
+	<xs:element name="lccNote">
+		<xs:complexType mixed="true">
+			<xs:attribute name="reasonForUseId" type="xs:integer"/>
+			<xs:attribute name="seq" use="required"/>
+			<xs:attribute name="type" type="xs:NCName"/>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="name" type="xs:string"/>
+	<xs:element name="note" type="xs:string"/>
+	<xs:element name="dailyCost" type="xs:string"/>
+</xs:schema>

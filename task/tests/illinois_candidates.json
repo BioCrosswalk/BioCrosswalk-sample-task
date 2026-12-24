@@ -1,0 +1,2512 @@
+{
+ "illinois_candidates": {
+  "irbesartan": [
+   {
+    "amount_usd": "0.00",
+    "application": "0020757",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "AVAPRO 75MG TABLET 75MG AVAPRO 75MG TABLET 90 CT TABS",
+    "ndc": "00024585090",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0090351",
+    "disposition": "excluded_by_name_terms: and, Hydrochlorothiazide, 300mg/12.5mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Irbesartan and Hydrochlorothiazide Tablets, USP, 300mg/12.5mg",
+    "ndc": "00054025513",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0090351",
+    "disposition": "excluded_by_name_terms: and, Hydrochlorothiazide, 300mg/12.5mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Irbesartan and Hydrochlorothiazide Tablets, USP, 300mg/12.5mg",
+    "ndc": "00054025522",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "3680.91",
+    "application": "0077369",
+    "disposition": "excluded_by_name_terms: HCTZ, 300MG/12.5MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "IRBESARTAN/HCTZ TABS 300MG/12.5MG 30",
+    "ndc": "00093823256",
+    "prescriptions": 213
+   },
+   {
+    "amount_usd": "643.13",
+    "application": "0077369",
+    "disposition": "excluded_by_name_terms: HCTZ, 300MG/12.5MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "IRBESARTAN/HCTZ TABS 300MG/12.5MG 90",
+    "ndc": "00093823298",
+    "prescriptions": 36
+   },
+   {
+    "amount_usd": "735.87",
+    "application": "0077369",
+    "disposition": "excluded_by_name_terms: HCTZ, 150MG/12.5MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "IRBESARTAN/HCTZ TABS 150MG/12.5MG 30",
+    "ndc": "00093823856",
+    "prescriptions": 41
+   },
+   {
+    "amount_usd": "1806.57",
+    "application": "0077369",
+    "disposition": "excluded_by_name_terms: HCTZ, 150MG/12.5MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "IRBESARTAN/HCTZ TABLETS 150MG/12.5MG 90",
+    "ndc": "00093823898",
+    "prescriptions": 122
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0020757",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN 75MG TABLET 90 CNT 75MG IRBESARTAN TABS, 75MG TABS",
+    "ndc": "00955104090",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0020757",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN 150MG TABLET 90 CN 150MG IRBESARTAN TABS, 150MG TAB",
+    "ndc": "00955104190",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0020757",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN 300MG TABLET 90 CN 300MG IRBESARTAN TABS, 300MG TAB",
+    "ndc": "00955104290",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0020758",
+    "disposition": "excluded_by_name_terms: HYDROCHLOROTHIAZIDE, 150/12.5MG, HCTZ",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "IRBESARTAN/HYDROCHLOROTHIAZIDE 150/12.5MG IRBESARTAN HCTZ, 150/",
+    "ndc": "00955104590",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0020758",
+    "disposition": "excluded_by_name_terms: HYDROCHLOROTHIAZIDE, 300/12.5MG, HCTZ",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "IRBESARTAN/HYDROCHLOROTHIAZIDE 300/12.5MG IRBESARTAN HCTZ, 300/",
+    "ndc": "00955104690",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0203020",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan USP 75mg 30ct",
+    "ndc": "29300021213",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0203020",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan 300mg 90s",
+    "ndc": "29300021419",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "6950.07",
+    "application": "0202910",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN 75 MG",
+    "ndc": "31722072930",
+    "prescriptions": 491
+   },
+   {
+    "amount_usd": "5001.84",
+    "application": "0202910",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN 75 MG",
+    "ndc": "31722072990",
+    "prescriptions": 371
+   },
+   {
+    "amount_usd": "12578.0",
+    "application": "0202910",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN 150 MG",
+    "ndc": "31722073030",
+    "prescriptions": 800
+   },
+   {
+    "amount_usd": "12574.74",
+    "application": "0202910",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN 150 MG",
+    "ndc": "31722073090",
+    "prescriptions": 871
+   },
+   {
+    "amount_usd": "4452.29",
+    "application": "0202910",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN 300 MG",
+    "ndc": "31722073130",
+    "prescriptions": 380
+   },
+   {
+    "amount_usd": "20588.16",
+    "application": "0202910",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN 300 MG",
+    "ndc": "31722073190",
+    "prescriptions": 1749
+   },
+   {
+    "amount_usd": "1035.14",
+    "application": "0202254",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan Tablets 75mg",
+    "ndc": "33342004707",
+    "prescriptions": 68
+   },
+   {
+    "amount_usd": "13677.52",
+    "application": "0202254",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irebesartan Tablets 75mg",
+    "ndc": "33342004710",
+    "prescriptions": 902
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0202254",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan Tablets 150mg",
+    "ndc": "33342004807",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "30399.47",
+    "application": "0202254",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irebesartan Tablets 150mg",
+    "ndc": "33342004810",
+    "prescriptions": 1903
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0202254",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan Tablets 300mg",
+    "ndc": "33342004907",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "20277.89",
+    "application": "0202254",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan Tablets 300mg",
+    "ndc": "33342004910",
+    "prescriptions": 1546
+   },
+   {
+    "amount_usd": "14047.99",
+    "application": "0202414",
+    "disposition": "excluded_by_name_terms: and, HCTZ, 150/12.5mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Irbesartan and HCTZ Tablets 150/12.5mg",
+    "ndc": "33342005707",
+    "prescriptions": 753
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0202414",
+    "disposition": "excluded_by_name_terms: and, HCTZ, 150/12.5mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Irbesartan and HCTZ Tablets 150/12.5mg",
+    "ndc": "33342005710",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "10471.68",
+    "application": "0202414",
+    "disposition": "excluded_by_name_terms: and, HCTZ, 300/12.5mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Irbesartan and HCTZ Tablets 300/12.5mg",
+    "ndc": "33342005807",
+    "prescriptions": 501
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0202414",
+    "disposition": "excluded_by_name_terms: and, HCTZ, 300/12.5mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Irbesartan and HCTZ Tablets 300/12.5mg",
+    "ndc": "33342005810",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "161.71",
+    "application": "0206194",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan 150 mg",
+    "ndc": "42658012204",
+    "prescriptions": 13
+   },
+   {
+    "amount_usd": "191.29",
+    "application": "0206194",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan 300 mg",
+    "ndc": "42658012304",
+    "prescriptions": 15
+   },
+   {
+    "amount_usd": "4338.68",
+    "application": "0203072",
+    "disposition": "excluded_by_name_terms: Hctz",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Irbesartan Hctz 150mg/12 5mg 90ct tablets",
+    "ndc": "43547033009",
+    "prescriptions": 279
+   },
+   {
+    "amount_usd": "4059.71",
+    "application": "0203072",
+    "disposition": "excluded_by_name_terms: Hctz",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Irbesartan Hctz 300mg/12 5mg 30ct tablets",
+    "ndc": "43547033103",
+    "prescriptions": 211
+   },
+   {
+    "amount_usd": "8722.2",
+    "application": "0203072",
+    "disposition": "excluded_by_name_terms: Hctz",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Irbesartan Hctz 300mg/12 5mg 90ct tablets",
+    "ndc": "43547033109",
+    "prescriptions": 466
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0203071",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN TABLETS 75MG 30CT",
+    "ndc": "43547037403",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "8143.52",
+    "application": "0203071",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN TABLETS 75MG 90CT",
+    "ndc": "43547037409",
+    "prescriptions": 562
+   },
+   {
+    "amount_usd": "632.08",
+    "application": "0203071",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN TABLETS USP 150MG 30CT",
+    "ndc": "43547037503",
+    "prescriptions": 33
+   },
+   {
+    "amount_usd": "18525.07",
+    "application": "0203071",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN TABLETS 150MG 90CT",
+    "ndc": "43547037509",
+    "prescriptions": 1118
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0203071",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN TABLETS 150MG 500CT",
+    "ndc": "43547037550",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0203071",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN TABLETS USP 300MG 30CT",
+    "ndc": "43547037603",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "13353.17",
+    "application": "0203071",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "IRBESARTAN TABLTS USP 300MG 90CT",
+    "ndc": "43547037609",
+    "prescriptions": 1057
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0203534",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan Tablet USP 75mg, 90ct",
+    "ndc": "59746044790",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0203534",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan Tablet USP 150mg, 30ct",
+    "ndc": "59746044830",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0203534",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan Tablet USP 150mg, 90ct",
+    "ndc": "59746044890",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0203534",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan Tablet USP 300mg, 90ct",
+    "ndc": "59746044990",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0091236",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan Tablets 75mg",
+    "ndc": "62332004130",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0091236",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan Tablets 75mg",
+    "ndc": "62332004190",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0091236",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan Tablets 150 mg",
+    "ndc": "62332004230",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0091236",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan Tablets 150 mg",
+    "ndc": "62332004290",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0091236",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan Tablets 300 mg",
+    "ndc": "62332004371",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "371.7",
+    "application": "0091236",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Irbesartan Tablets 300 mg",
+    "ndc": "62332004390",
+    "prescriptions": 33
+   },
+   {
+    "amount_usd": "3704.31",
+    "application": "0091370",
+    "disposition": "excluded_by_name_terms: HCTZ",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Irbesartan HCTZ Tablets 150/12.5",
+    "ndc": "62332005190",
+    "prescriptions": 231
+   },
+   {
+    "amount_usd": "3550.74",
+    "application": "0091370",
+    "disposition": "excluded_by_name_terms: HCTZ",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Irbesartan HCTZ Tablets 300/12.5",
+    "ndc": "62332005290",
+    "prescriptions": 194
+   }
+  ],
+  "minocycline_oral": [
+   {
+    "amount_usd": "0.00",
+    "application": "0063065",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "MINOCYCLINE HCL 75MG 100",
+    "ndc": "00591315301",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0063181",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "MINOCYCLINE HCL 50MG 100",
+    "ndc": "00591569401",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0063181",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "MINOCYCLINE HCL 50MG",
+    "ndc": "00591569460",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "43692.08",
+    "application": "0063065",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "application_link"
+    ],
+    "name": "MONOCYCLINE HCL 100MG 50",
+    "ndc": "00591569550",
+    "prescriptions": 2039
+   },
+   {
+    "amount_usd": "14159.13",
+    "application": "0065062",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline 50 MG",
+    "ndc": "13668048201",
+    "prescriptions": 948
+   },
+   {
+    "amount_usd": "964.74",
+    "application": "0065062",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline 75 MG Caps",
+    "ndc": "13668048301",
+    "prescriptions": 42
+   },
+   {
+    "amount_usd": "12859.77",
+    "application": "0065062",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "MINOCYCLINE HCL",
+    "ndc": "13668048405",
+    "prescriptions": 566
+   },
+   {
+    "amount_usd": "41746.89",
+    "application": "0065062",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "MINOCYCLINE HCL",
+    "ndc": "13668048450",
+    "prescriptions": 2025
+   },
+   {
+    "amount_usd": "4194.2",
+    "application": "0065156",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline HCL 50",
+    "ndc": "13668048501",
+    "prescriptions": 201
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0065156",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline 50 MG",
+    "ndc": "13668048601",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "29265.08",
+    "application": "0065156",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline 100 MG",
+    "ndc": "13668048750",
+    "prescriptions": 739
+   },
+   {
+    "amount_usd": "332.26",
+    "application": "0090867",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "MINOCYCLINE HCL CAPS 100 MG",
+    "ndc": "57664085385",
+    "prescriptions": 15
+   },
+   {
+    "amount_usd": "1813.81",
+    "application": "0213662",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline HCl Tablets 50 mg - 100/Bottle",
+    "ndc": "59651033701",
+    "prescriptions": 68
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0213662",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline HCl Tablets 75 mg - 100/Bottle",
+    "ndc": "59651033801",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "4259.1",
+    "application": "0213662",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline HCl Tablets 100 mg - 50/Bottle",
+    "ndc": "59651033950",
+    "prescriptions": 152
+   },
+   {
+    "amount_usd": "3257.86",
+    "application": "0065470",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "application_link"
+    ],
+    "name": "MINOCYLCINE 50MG CAPSULE 100",
+    "ndc": "65862020901",
+    "prescriptions": 206
+   },
+   {
+    "amount_usd": "454.71",
+    "application": "0065470",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "application_link"
+    ],
+    "name": "MINOCYLCINE 75MG CAPSULE 100",
+    "ndc": "65862021001",
+    "prescriptions": 22
+   },
+   {
+    "amount_usd": "7954.95",
+    "application": "0065470",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "MINOCYCLINE CAPSULE 500",
+    "ndc": "65862021105",
+    "prescriptions": 418
+   },
+   {
+    "amount_usd": "14263.11",
+    "application": "0065470",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "MINOCYCLINE 100MG CAPSULE 50",
+    "ndc": "65862021150",
+    "prescriptions": 674
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0204453",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline HCI ER Tablets 55mg",
+    "ndc": "67877043630",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0204453",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline HCI ER 105mg Tabs",
+    "ndc": "67877043830",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0204453",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline HCl ER 90mg Tabs 30's",
+    "ndc": "67877057630",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0204453",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline HCl ER 65mg Tabs 30's",
+    "ndc": "67877064330",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "5939.4",
+    "application": "0063011",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline Cap (50 mg 100ct)",
+    "ndc": "68382031601",
+    "prescriptions": 520
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0063009",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline Cap (75 mg 100ct)",
+    "ndc": "68382031701",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "31474.55",
+    "application": "0063009",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Minocycline Cap (100 mg 50ct)",
+    "ndc": "68382031818",
+    "prescriptions": 1757
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0050444",
+    "disposition": "excluded_by_name_terms: Powder",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Minocin (minocycline-Hydrochloride) Powder EQ 100mg",
+    "ndc": "70842016010",
+    "prescriptions": 0
+   }
+  ],
+  "oxycodone_ir": [
+   {
+    "amount_usd": "0.00",
+    "application": "0204037",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCl Oral Solution 5mg/5mL Strawberry Flavored",
+    "ndc": "00054039041",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "10952.98",
+    "application": "0204037",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCl Oral Solution 5mg/5mL Strawberry Flavored",
+    "ndc": "00054039063",
+    "prescriptions": 737
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: ER",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE HCL ER TABLET, CII 10 MG",
+    "ndc": "00093573101",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: ER",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE HCL ER TABLETS, CII 20MG",
+    "ndc": "00093573201",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: ER",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE HCL ER TABLETS, CII 40 MG",
+    "ndc": "00093573301",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0206822",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride Oral Solution, AF DF RT",
+    "ndc": "00121082601",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "19956.6",
+    "application": "0087463",
+    "disposition": "excluded_by_name_terms: AND, ACETAMINOPHEN, 5/325 MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE HYDROCHLORIDE AND ACETAMINOPHEN TABLETS 5/325 MG",
+    "ndc": "00406051201",
+    "prescriptions": 2460
+   },
+   {
+    "amount_usd": "39823.78",
+    "application": "0087463",
+    "disposition": "excluded_by_name_terms: AND, ACETAMINOPHEN, 5/325 MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE HYDROCHLORIDE AND ACETAMINOPHEN TABLETS 5/325 MG",
+    "ndc": "00406051205",
+    "prescriptions": 4317
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0087463",
+    "disposition": "excluded_by_name_terms: AND, ACETAMINOPHEN",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE AND ACETAMINOPHEN",
+    "ndc": "00406051262",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "27096.93",
+    "application": "0040545",
+    "disposition": "excluded_by_name_terms: AND, ACETAMINOPHEN",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE AND ACETAMINOPHEN TABLETS",
+    "ndc": "00406052201",
+    "prescriptions": 1897
+   },
+   {
+    "amount_usd": "3353.39",
+    "application": "0040545",
+    "disposition": "excluded_by_name_terms: AND, ACETAMINOPHEN",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE AND ACETAMINOPHEN TABLETS",
+    "ndc": "00406052205",
+    "prescriptions": 204
+   },
+   {
+    "amount_usd": "111128.0",
+    "application": "0040545",
+    "disposition": "excluded_by_name_terms: &, ACETAMINOPHEN",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE & ACETAMINOPHEN TABLET",
+    "ndc": "00406052301",
+    "prescriptions": 5462
+   },
+   {
+    "amount_usd": "12107.49",
+    "application": "0040545",
+    "disposition": "excluded_by_name_terms: &, ACETAMINOPHEN",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE & ACETAMINOPHEN TABLETS",
+    "ndc": "00406052305",
+    "prescriptions": 650
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0040545",
+    "disposition": "excluded_by_name_terms: AND, ACETAMINOPHEN, 10/325MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE AND ACETAMINOPHEN TABLETS 10/325MG",
+    "ndc": "00406052362",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "138605.38",
+    "application": "0076758",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "M-OXY TABLETS (5 MG)",
+    "ndc": "00406055201",
+    "prescriptions": 19564
+   },
+   {
+    "amount_usd": "215.93",
+    "application": "0076758",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HCL TABLETS, USP 5MG",
+    "ndc": "00406055262",
+    "prescriptions": 28
+   },
+   {
+    "amount_usd": "34591.29",
+    "application": "0076758",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCL 10MG TAB",
+    "ndc": "00406851001",
+    "prescriptions": 2877
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0076758",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCL 10MG TAB",
+    "ndc": "00406851062",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "18260.61",
+    "application": "0076758",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HYDROCHLORIDE TABLETS, 15MG",
+    "ndc": "00406851501",
+    "prescriptions": 1182
+   },
+   {
+    "amount_usd": "8438.26",
+    "application": "0076758",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCL 20MG TAB",
+    "ndc": "00406852001",
+    "prescriptions": 362
+   },
+   {
+    "amount_usd": "17015.02",
+    "application": "0076758",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HYDROCHLORIDE TABLETS, 30MG",
+    "ndc": "00406853001",
+    "prescriptions": 688
+   },
+   {
+    "amount_usd": "4605.57",
+    "application": "0210758",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride 5 mg/5mL",
+    "ndc": "00406855605",
+    "prescriptions": 254
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0210758",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride 100 mg/5mL",
+    "ndc": "00406855730",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0040105",
+    "disposition": "excluded_by_name_terms: APAP",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE/APAP TAB",
+    "ndc": "00603499821",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "2287.38",
+    "application": "0207511",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE 5MG/5ML SOLUTION",
+    "ndc": "00904667840",
+    "prescriptions": 234
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0207511",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE 5MG/5ML SOLUTION",
+    "ndc": "00904682894",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0203638",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HCL 5MG TABS UD",
+    "ndc": "00904696661",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0207510",
+    "disposition": "excluded_by_name_terms: APAP, 10-325MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE/APAP 10-325MG TAB",
+    "ndc": "00904709561",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "2657.31",
+    "application": "0091393",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXCODONE HCL TABLETS USP 15 MG",
+    "ndc": "10702000801",
+    "prescriptions": 277
+   },
+   {
+    "amount_usd": "423.28",
+    "application": "0091393",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCL Tablets 15 mg",
+    "ndc": "10702000850",
+    "prescriptions": 28
+   },
+   {
+    "amount_usd": "1365.75",
+    "application": "0091393",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HCL TABLET USP 30 MG",
+    "ndc": "10702000901",
+    "prescriptions": 60
+   },
+   {
+    "amount_usd": "383.9",
+    "application": "0091393",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCL Tablets 30 mg",
+    "ndc": "10702000950",
+    "prescriptions": 11
+   },
+   {
+    "amount_usd": "31898.74",
+    "application": "0091393",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HCL TABLET USP 5 MG",
+    "ndc": "10702001801",
+    "prescriptions": 5700
+   },
+   {
+    "amount_usd": "9882.94",
+    "application": "0091393",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCL Tablets 5 mg",
+    "ndc": "10702001850",
+    "prescriptions": 1252
+   },
+   {
+    "amount_usd": "4477.76",
+    "application": "0202773",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCL Capsules 5 MG",
+    "ndc": "10702002301",
+    "prescriptions": 252
+   },
+   {
+    "amount_usd": "30618.41",
+    "application": "0091393",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HCL TABLET USP 10 MG",
+    "ndc": "10702005601",
+    "prescriptions": 3260
+   },
+   {
+    "amount_usd": "5623.71",
+    "application": "0091393",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCL Tablets 10 mg",
+    "ndc": "10702005650",
+    "prescriptions": 607
+   },
+   {
+    "amount_usd": "3756.13",
+    "application": "0091393",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HCL TABLET USP 20 MG",
+    "ndc": "10702005701",
+    "prescriptions": 219
+   },
+   {
+    "amount_usd": "1259.92",
+    "application": "0091393",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCL Tablets 20 mg",
+    "ndc": "10702005750",
+    "prescriptions": 162
+   },
+   {
+    "amount_usd": "795.17",
+    "application": "0210644",
+    "disposition": "excluded_by_name_terms: and, Acetaminophen, 2.5mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone and Acetaminophen Tablets 2.5mg/325mg",
+    "ndc": "10702018401",
+    "prescriptions": 16
+   },
+   {
+    "amount_usd": "659.14",
+    "application": "0210644",
+    "disposition": "excluded_by_name_terms: and, Acetaminophen, 5mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone and Acetaminophen Tablets 5mg/325mg",
+    "ndc": "10702018501",
+    "prescriptions": 62
+   },
+   {
+    "amount_usd": "231.87",
+    "application": "0210644",
+    "disposition": "excluded_by_name_terms: and, Acetaminophen, 7.5 mg/325 mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone and Acetaminophen Tabs 7.5 mg/325 mg",
+    "ndc": "10702018601",
+    "prescriptions": 12
+   },
+   {
+    "amount_usd": "743.7",
+    "application": "0210644",
+    "disposition": "excluded_by_name_terms: and, Acetaminophen, 10mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone and Acetaminophen Tablets 10mg/325mg",
+    "ndc": "10702018701",
+    "prescriptions": 28
+   },
+   {
+    "amount_usd": "1995.58",
+    "application": "0210644",
+    "disposition": "excluded_by_name_terms: and, Acetaminophen, 10mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone and Acetaminophen Tablets 10mg/325mg",
+    "ndc": "10702018750",
+    "prescriptions": 112
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0201972",
+    "disposition": "excluded_by_name_terms: ACETAMINOPHEN, 5MG/325MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE ACETAMINOPHEN TABLETS 5MG/325MG 100",
+    "ndc": "13107004401",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0201972",
+    "disposition": "excluded_by_name_terms: ACETAMINOPHEN, 7.5MG/325MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE ACETAMINOPHEN TABLETS 7.5MG/325MG 100",
+    "ndc": "13107004501",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0202160",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE TABLET 5MG 100",
+    "ndc": "13107005501",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0207418",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCL Tabs 10Mg 500Ct",
+    "ndc": "31722091705",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "148.56",
+    "application": "0207419",
+    "disposition": "excluded_by_name_terms: APAP, 5mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone/APAP Tabs 5mg/325mg 100ct",
+    "ndc": "31722094901",
+    "prescriptions": 21
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0207419",
+    "disposition": "excluded_by_name_terms: APAP, 5/325MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone APAP Tabs 5/325MG 500CT",
+    "ndc": "31722094905",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "217.04",
+    "application": "0207419",
+    "disposition": "excluded_by_name_terms: APAP, 7.5/325MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone APAP Tabs 7.5/325MG  100 ct",
+    "ndc": "31722095001",
+    "prescriptions": 13
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0207419",
+    "disposition": "excluded_by_name_terms: APAP, 7.5mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone/APAP Tabs 7.5mg/325mg 500ct",
+    "ndc": "31722095005",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "1350.18",
+    "application": "0207419",
+    "disposition": "excluded_by_name_terms: APAP, 10/325MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone APAP Tabs 10/325MG 100ct",
+    "ndc": "31722095101",
+    "prescriptions": 59
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0207419",
+    "disposition": "excluded_by_name_terms: APAP, 10mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone/APAP Tabs 10mg/325mg 500ct",
+    "ndc": "31722095105",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0202662",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hcl Tablets 10 mg",
+    "ndc": "42806000601",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0091490",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride Tablets 5mg UD",
+    "ndc": "42858000110",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "26799.5",
+    "application": "0091490",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride 10mg",
+    "ndc": "42858000201",
+    "prescriptions": 2054
+   },
+   {
+    "amount_usd": "2405.25",
+    "application": "0091490",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride 15mg",
+    "ndc": "42858000301",
+    "prescriptions": 195
+   },
+   {
+    "amount_usd": "9461.81",
+    "application": "0091490",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride 20mg",
+    "ndc": "42858000401",
+    "prescriptions": 421
+   },
+   {
+    "amount_usd": "2207.73",
+    "application": "0091490",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride 30mg",
+    "ndc": "42858000501",
+    "prescriptions": 107
+   },
+   {
+    "amount_usd": "24737.26",
+    "application": "0201278",
+    "disposition": "excluded_by_name_terms: and, Acetaminophen, 5mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone and Acetaminophen Tablets 5mg/325mg",
+    "ndc": "42858010201",
+    "prescriptions": 3159
+   },
+   {
+    "amount_usd": "7763.34",
+    "application": "0201278",
+    "disposition": "excluded_by_name_terms: and, Acetaminophen, 5mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone and Acetaminophen Tablets 5mg/325mg",
+    "ndc": "42858010250",
+    "prescriptions": 585
+   },
+   {
+    "amount_usd": "14767.69",
+    "application": "0201278",
+    "disposition": "excluded_by_name_terms: and, Acetaminophen, 7.5mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone and Acetaminophen Tablets 7.5mg/325mg",
+    "ndc": "42858010301",
+    "prescriptions": 1088
+   },
+   {
+    "amount_usd": "5292.0",
+    "application": "0201278",
+    "disposition": "excluded_by_name_terms: and, Acetaminophen, 7.5mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone and Acetaminophen Tablets 7.5mg/325mg",
+    "ndc": "42858010350",
+    "prescriptions": 302
+   },
+   {
+    "amount_usd": "51826.64",
+    "application": "0201278",
+    "disposition": "excluded_by_name_terms: and, Acetaminophen, 10mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone and Acetaminophen Tablets 10mg/325mg",
+    "ndc": "42858010401",
+    "prescriptions": 2940
+   },
+   {
+    "amount_usd": "21991.09",
+    "application": "0201278",
+    "disposition": "excluded_by_name_terms: and, Acetaminophen, 10mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone and Acetaminophen Tablets 10mg/325mg",
+    "ndc": "42858010450",
+    "prescriptions": 991
+   },
+   {
+    "amount_usd": "5119.57",
+    "application": "0202677",
+    "disposition": "excluded_by_name_terms: w/, Acetaminophen, 5mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone w/ Acetaminophen 5mg/325mg 100ct",
+    "ndc": "47781019601",
+    "prescriptions": 516
+   },
+   {
+    "amount_usd": "3878.89",
+    "application": "0202677",
+    "disposition": "excluded_by_name_terms: w/, Acetaminophen, 5mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone w/ Acetaminophen 5mg/325mg 500ct",
+    "ndc": "47781019605",
+    "prescriptions": 384
+   },
+   {
+    "amount_usd": "2372.9",
+    "application": "0202677",
+    "disposition": "excluded_by_name_terms: w/, Acetaminophen, 7.5mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone w/ Acetaminophen 7.5mg/325mg 100ct",
+    "ndc": "47781022901",
+    "prescriptions": 158
+   },
+   {
+    "amount_usd": "2074.15",
+    "application": "0202677",
+    "disposition": "excluded_by_name_terms: w/, Acetaminophen, 7.5mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone w/ Acetaminophen 7.5mg/325mg 500ct",
+    "ndc": "47781022905",
+    "prescriptions": 211
+   },
+   {
+    "amount_usd": "8749.71",
+    "application": "0202677",
+    "disposition": "excluded_by_name_terms: w/, Acetaminophen, 10mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone w/ Acetaminophen 10mg/325mg 100ct",
+    "ndc": "47781023001",
+    "prescriptions": 415
+   },
+   {
+    "amount_usd": "3770.28",
+    "application": "0202677",
+    "disposition": "excluded_by_name_terms: w/, Acetaminophen, 10mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone w/ Acetaminophen 10mg/325mg 500ct",
+    "ndc": "47781023005",
+    "prescriptions": 230
+   },
+   {
+    "amount_usd": "1534.82",
+    "application": "0202677",
+    "disposition": "excluded_by_name_terms: w/, Acetaminophen, 10mg/325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone w/ Acetaminophen 10mg/325mg 250ct",
+    "ndc": "47781023063",
+    "prescriptions": 68
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0202116",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride Tablet USP 5mg",
+    "ndc": "47781026301",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "2952.84",
+    "application": "0202116",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCl 5mg Tabs - 500 Ct CII",
+    "ndc": "47781026305",
+    "prescriptions": 508
+   },
+   {
+    "amount_usd": "1571.79",
+    "application": "0202116",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride Tablet USP 15mg",
+    "ndc": "47781026401",
+    "prescriptions": 160
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0202116",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCl 15mg Tabs - 500 Ct CII",
+    "ndc": "47781026405",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "1143.66",
+    "application": "0202116",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride Tablet USP 30mg",
+    "ndc": "47781026501",
+    "prescriptions": 56
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0040778",
+    "disposition": "excluded_by_name_terms: AND, ACETAMINOPHEN, 325MG;10MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE AND ACETAMINOPHEN 325MG;10MG",
+    "ndc": "50268064615",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "516.97",
+    "application": "0040777",
+    "disposition": "excluded_by_name_terms: AND, ACETAMINOPHEN, 5/325 mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE AND ACETAMINOPHEN Tablets USP 5/325 mg",
+    "ndc": "53746020301",
+    "prescriptions": 36
+   },
+   {
+    "amount_usd": "1196.56",
+    "application": "0040777",
+    "disposition": "excluded_by_name_terms: AND, ACETAMINOPHEN, 5/325 mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE AND ACETAMINOPHEN Tablets USP 5/325 mg",
+    "ndc": "53746020305",
+    "prescriptions": 109
+   },
+   {
+    "amount_usd": "941.64",
+    "application": "0040778",
+    "disposition": "excluded_by_name_terms: AND, ACETAMINOPHEN, 10/325 mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE AND ACETAMINOPHEN Tablets USP 10/325 mg",
+    "ndc": "53746020401",
+    "prescriptions": 58
+   },
+   {
+    "amount_usd": "303.36",
+    "application": "0040778",
+    "disposition": "excluded_by_name_terms: AND, ACETAMINOPHEN, 10/325 mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE AND ACETAMINOPHEN Tablets, USP 10/325 mg CII",
+    "ndc": "53746020405",
+    "prescriptions": 17
+   },
+   {
+    "amount_usd": "99946.93",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: Contin, Controlled",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OxyContin (Oxycodone Hydrochloride Controlled-Release) Tab 10mg",
+    "ndc": "59011041010",
+    "prescriptions": 381
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: Contin, Controlled",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OxyContin (Oxycodone Hydrochloride Controlled-Release) Tab 10mg",
+    "ndc": "59011041020",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "68357.62",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: Contin, Controlled",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OxyContin (Oxycodone Hydrochloride Controlled-Release) Tab 15mg",
+    "ndc": "59011041510",
+    "prescriptions": 158
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: Contin, Controlled",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OxyContin (Oxycodone Hydrochloride Controlled-Release) Tab 15mg",
+    "ndc": "59011041520",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "192251.21",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: Contin, Controlled",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OxyContin (Oxycodone Hydrochloride Controlled-Release) Tab 20mg",
+    "ndc": "59011042010",
+    "prescriptions": 324
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: Contin, Controlled",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OxyContin (Oxycodone Hydrochloride Controlled-Release) Tab 20mg",
+    "ndc": "59011042020",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "153259.14",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: Contin, Controlled",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OxyContin (Oxycodone Hydrochloride Controlled-Release) Tab 30mg",
+    "ndc": "59011043010",
+    "prescriptions": 204
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: Contin, Controlled",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OxyContin (Oxycodone Hydrochloride Controlled-Release) Tab 30mg",
+    "ndc": "59011043020",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "62832.7",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: Contin, Controlled",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OxyContin (Oxycodone Hydrochloride Controlled-Release) Tab 40mg",
+    "ndc": "59011044010",
+    "prescriptions": 65
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: Contin, Controlled",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OxyContin (Oxycodone Hydrochloride Controlled-Release) Tab 40mg",
+    "ndc": "59011044020",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "65688.15",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: Contin, Controlled",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OxyContin (Oxycodone Hydrochloride Controlled-Release) Tab 60mg",
+    "ndc": "59011046010",
+    "prescriptions": 47
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: Contin, Controlled",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OxyContin (Oxycodone Hydrochloride Controlled-Release) Tab 60mg",
+    "ndc": "59011046020",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: Contin, Controlled",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OxyContin (Oxycodone Hydrochloride Controlled-Release) Tab 80mg",
+    "ndc": "59011048010",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0207510",
+    "disposition": "excluded_by_name_terms: &, ACETAMINOPHEN, 5MG/325MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE & ACETAMINOPHEN TAB CII 5MG/325MG",
+    "ndc": "60687064201",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "4095.6",
+    "application": "0204979",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride Oral Solution USP CII",
+    "ndc": "62559015116",
+    "prescriptions": 182
+   },
+   {
+    "amount_usd": "8350.49",
+    "application": "0205177",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride Capsules 5 mg",
+    "ndc": "62559016701",
+    "prescriptions": 491
+   },
+   {
+    "amount_usd": "105.64",
+    "application": "0077712",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride 5mg Tablet",
+    "ndc": "64380025901",
+    "prescriptions": 24
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0077712",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride 10mg Tablet",
+    "ndc": "64380026001",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0077712",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride 15mg Tablet",
+    "ndc": "64380026101",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0077712",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride 30mg Tablet",
+    "ndc": "64380026301",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "408.54",
+    "application": "0200535",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride Oral Solution 5mg/5mL",
+    "ndc": "64950035450",
+    "prescriptions": 23
+   },
+   {
+    "amount_usd": "10238.59",
+    "application": "0203638",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HYDROCHLORIDE TABLETS, USP 5MG CII",
+    "ndc": "65162004710",
+    "prescriptions": 1479
+   },
+   {
+    "amount_usd": "88.35",
+    "application": "0203638",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HYDROCHLORIDE TABLETS, USP 5MG CII",
+    "ndc": "65162004750",
+    "prescriptions": 11
+   },
+   {
+    "amount_usd": "578.27",
+    "application": "0203638",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HYDROCHLORIDE TABLETS, USP 10MG CII",
+    "ndc": "65162004810",
+    "prescriptions": 56
+   },
+   {
+    "amount_usd": "1735.05",
+    "application": "0203638",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HYDROCHLORIDE TABLETS, USP 15MGT CII",
+    "ndc": "65162004910",
+    "prescriptions": 186
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0203638",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HYDROCHLORIDE TABLETS, USP 20MG CII",
+    "ndc": "65162005010",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "1768.09",
+    "application": "0203638",
+    "disposition": "counted_in_class",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HYDROCHLORIDE TABLETS, USP 30MG CII",
+    "ndc": "65162005110",
+    "prescriptions": 102
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0040778",
+    "disposition": "excluded_by_name_terms: AND, ACETAMINOPHEN, 7.5MG/325MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE AND ACETAMINOPHEN TABLETS, USP CII 7.5MG/325MG",
+    "ndc": "65162020710",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0040778",
+    "disposition": "excluded_by_name_terms: AND, ACETAMINOPHEN, 7.5MG/325MG",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "OXYCODONE AND ACETAMINOPHEN TABLETS, USP CII 7.5MG/325MG",
+    "ndc": "65162020750",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0091393",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCI CIII 5mg 100UD",
+    "ndc": "68084035401",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0091393",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "OXYCODONE HCL TAB 10MG 100UD C2",
+    "ndc": "68084096801",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0203107",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone HCl 5 mg Capsules",
+    "ndc": "68308014501",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: ER",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone HCL ER 10mg",
+    "ndc": "69238229401",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0022272",
+    "disposition": "excluded_by_name_terms: ER",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone HCL ER 20mg",
+    "ndc": "69238229601",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0209897",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "Oxycodone Hydrochloride Oral Solution 100mg/5mL",
+    "ndc": "71930002330",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0207510",
+    "disposition": "excluded_by_name_terms: Acetaminophen, 5-325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone-Acetaminophen Oral Tablet 5-325mg",
+    "ndc": "71930004512",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0207510",
+    "disposition": "excluded_by_name_terms: Acetaminophen, 5-325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone-Acetaminophen Oral Tablet 5-325mg",
+    "ndc": "71930004552",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0207510",
+    "disposition": "excluded_by_name_terms: Acetaminophen, 7.5-325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone-Acetaminophen Oral Tablet 7.5-325mg",
+    "ndc": "71930004612",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0207510",
+    "disposition": "excluded_by_name_terms: Acetaminophen, 7.5-325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone-Acetaminophen Oral Tablet 7.5-325mg",
+    "ndc": "71930004652",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0207510",
+    "disposition": "excluded_by_name_terms: Acetaminophen, 10-325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone-Acetaminophen Oral Tablet 10-325mg",
+    "ndc": "71930004712",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0207510",
+    "disposition": "excluded_by_name_terms: Acetaminophen, 10-325mg",
+    "linked_by": [
+     "name_match"
+    ],
+    "name": "Oxycodone-Acetaminophen Oral Tablet 10-325mg",
+    "ndc": "71930004752",
+    "prescriptions": 0
+   },
+   {
+    "amount_usd": "0.00",
+    "application": "0209777",
+    "disposition": "all_illinois_rows_suppressed",
+    "linked_by": [
+     "name_match",
+     "application_link",
+     "labeler_product_link"
+    ],
+    "name": "ROXYBOND 5mg",
+    "ndc": "81140010110",
+    "prescriptions": 0
+   }
+  ]
+ },
+ "uk_legacy_salbutamol_inhaler_rows": {
+  "england_items": 4,
+  "northern_ireland_rows": 0,
+  "scotland_brand_items": 0,
+  "scotland_generic_items": 20
+ }
+}
