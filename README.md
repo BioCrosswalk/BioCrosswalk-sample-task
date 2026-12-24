@@ -13,8 +13,6 @@ The task asks an agent to bring a drug-utilization reference sheet up to date: 4
 | `controls/oracle/grader/` | The grader's output for the reference solution: reward 1 |
 | `controls/noop/grader/` | The grader's output when the agent hands in nothing: reward 0 |
 
-Everything under `results/` and `controls/` was produced by the agents or by the grader and is kept as it came out, except that in the transcripts a personal email address was replaced with the organization's address and the home-folder path was shortened to ~.
-
 ## Results
 
 Five runs per model, all at effort xhigh, on the same version of the task. A step is one bash call.
